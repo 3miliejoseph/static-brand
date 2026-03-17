@@ -1,0 +1,74 @@
+/* ─── RESET ─────────────────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ─── BASE ───────────────────────────────────────────────── */
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;                  /* canvas fills the whole screen */
+  background: #0a0a0a;
+  font-family: monospace;
+  cursor: none;                      /* we draw our own cursor on canvas */
+}
+
+/* ─── CANVAS ─────────────────────────────────────────────── */
+#canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* ─── NAV TABS ───────────────────────────────────────────── */
+#nav {
+  position: fixed;             /* sits on top of the canvas */
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  gap: 0;
+  padding: 0 20px;
+  z-index: 10;
+  pointer-events: none;        /* let mouse events pass through to canvas... */
+}
+
+.tab {
+  pointer-events: all;         /* ...except on the buttons themselves */
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  color: #444;
+  padding: 14px 18px;
+  font-family: monospace;
+  font-size: 11px;
+  letter-spacing: 3px;
+  cursor: pointer;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.tab:hover {
+  color: #aaa;
+}
+
+.tab.active {
+  color: #00F0FF;              /* electric blue accent */
+  border-bottom-color: #00F0FF;
+}
+
+/* ─── HUD OVERLAY ────────────────────────────────────────── */
+#hud {
+  position: fixed;
+  bottom: 16px;
+  left: 20px;
+  right: 20px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: rgba(0, 240, 255, 0.3);
+  z-index: 10;
+  pointer-events: none;
+}

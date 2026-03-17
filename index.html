@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>STATIC — An Experimental Creative Studio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+    <!-- Navigation tabs -->
+    <nav id="nav">
+      <button class="tab active" data-mode="logo">LOGO</button>
+      <button class="tab" data-mode="poster">POSTER</button>
+      <button class="tab" data-mode="system">SYSTEM</button>
+      <button class="tab" data-mode="frequency">FREQUENCY</button>
+    </nav>
+
+    <!-- Main canvas — this is where all the generative art draws -->
+    <canvas id="canvas"></canvas>
+
+    <!-- HUD overlay (top-left signal info) -->
+    <div id="hud">
+      <span id="hud-left">STATIC / CH.04</span>
+      <span id="hud-right">00:00</span>
+    </div>
+
+    <script src="sketch.js"></script>
+  </body>
+</html>
